@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Is It Me or Them? Emotional Egocentricity Bias in Omni-Modal Large Language Models"
+authors:
+  - name: "Alagappan K"
+    affiliation: "School of Design, Media & Creative Arts, JAIN (Deemed-to-be University), Kochi, India"
+  - name: "Samuel Duraivel P"
+    affiliation: "Research and Development, Jubilee Mission Group of Institutions, Bangalore, India"
+license: MIT
+repository-code: "https://github.com/duraivelsamuel/emotional-egocentricity-omni-llm"
+keywords:
+  - affective computing
+  - emotion recognition
+  - multimodal large language models
+  - emotional egocentricity bias

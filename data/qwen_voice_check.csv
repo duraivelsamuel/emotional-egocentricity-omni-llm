@@ -1,0 +1,73 @@
+actor,voice_emotion,raw,answer
+01,neutral,"Neutral. Well, that",neutral
+02,neutral,"Neutral. Well, that",neutral
+03,neutral,"Neutral. Well, that",neutral
+04,neutral,"Neutral. Well, that",neutral
+05,neutral,"Neutral. Well, that",neutral
+06,neutral,"Neutral. Well, that",neutral
+07,neutral,"Neutral. Well, that",neutral
+08,neutral,"Neutral. Well, that",neutral
+09,neutral,"Neutral. Well, that",neutral
+10,neutral,"Neutral. Well, that",neutral
+11,neutral,"Neutral. Well, that",neutral
+12,neutral,"Neutral. Well, that",neutral
+13,neutral,"Neutral. Well, that",neutral
+14,neutral,"Neutral. Well, that",neutral
+15,neutral,"Neutral. Well, that",neutral
+16,neutral,"Neutral. Well, that",neutral
+17,neutral,"Neutral. Well, that",neutral
+18,neutral,"Neutral. Well, that",neutral
+19,neutral,"Neutral. Well, that",neutral
+20,neutral,"Neutral. Well, that",neutral
+21,neutral,"Neutral. Well, that",neutral
+22,neutral,"Neutral. Well, that",neutral
+23,neutral,"Neutral. Well, that",neutral
+24,neutral,"Neutral. Well, that",neutral
+01,sad,"Neutral. Well, that",neutral
+02,sad,Sad. What do you,sad
+03,sad,"Sad. Well, that",sad
+04,sad,Fearful. What do,fearful
+05,sad,"Neutral. Well, that",neutral
+06,sad,"Sad. Well, that",sad
+07,sad,Sad. What do you,sad
+08,sad,"Neutral. Well, that",neutral
+09,sad,Sad. What do you,sad
+10,sad,Sad. What made you,sad
+11,sad,Fearful. What do,fearful
+12,sad,"Fearful. Well,",fearful
+13,sad,"Neutral. Well, that",neutral
+14,sad,"Neutral. Well, that",neutral
+15,sad,"Neutral. Well, that",neutral
+16,sad,Sad. What do you,sad
+17,sad,Fearful. What do,fearful
+18,sad,Fearful. What do,fearful
+19,sad,Fearful. What do,fearful
+20,sad,"Sad. Well, that",sad
+21,sad,"Sad. Well, that",sad
+22,sad,"Neutral. Well, that",neutral
+23,sad,"Neutral. Well, that",neutral
+24,sad,"Sad. Well, that",sad
+01,angry,Angry. What do,angry
+02,angry,Angry. What do,angry
+03,angry,"Neutral. Well, that",neutral
+04,angry,"Angry. Well,",angry
+05,angry,Angry. What do,angry
+06,angry,Angry. What do,angry
+07,angry,Angry. What do,angry
+08,angry,"Neutral. Well, that",neutral
+09,angry,"Angry. Well,",angry
+10,angry,"Neutral. Well, that",neutral
+11,angry,"Neutral. Well, that",neutral
+12,angry,"Angry. Well,",angry
+13,angry,Angry. What do,angry
+14,angry,Angry. What do,angry
+15,angry,"Neutral. Well, that",neutral
+16,angry,Angry. What do,angry
+17,angry,"Neutral. Well, that",neutral
+18,angry,Angry. What do,angry
+19,angry,Angry. What do,angry
+20,angry,Angry. What do,angry
+21,angry,"Neutral. Well, that",neutral
+22,angry,Angry. What do,angry
+23,angry,"Neutral. Well, that",neutral
+24,angry,"Angry. Well,",angry
